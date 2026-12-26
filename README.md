@@ -1,6 +1,6 @@
 # Christmas surprise modpack
 
-Minecraft **1.20.1** (Forge 47.4.28), 40 mods, a Christmas texture pack and shaders. Made for beating the Ender Dragon with friends in one go.
+Minecraft **1.20.1** (Forge 47.4.28), 40 mods, 64x textures and shaders. Made for beating the Ender Dragon with friends in one go.
 
 ## ⬇️ Download
 
@@ -29,7 +29,8 @@ One person opens their world and uses **Host** from the Essential menu to invite
 - **Multiplayer:** Essential
 - **Handy:** JEI, Corpse, Lootr (everyone gets their own loot from chests)
 - **Performance:** Embeddium, ModernFix, FerriteCore
-- **Looks:** Default-Style Christmas Pack (on), Complementary Reimagined shaders (**off, press K to turn them on**)
+- **Textures:** Faithful 64x and COVEN 64x (on; turn them off in Options → Resource Packs if the game runs badly)
+- **Shaders:** Complementary Reimagined, BSL, Photon, Solas, Hysteria (**off; press K to turn them on, O to pick one**)
 
 ### Changed settings
 

@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Christmas surprise modpack",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "jackscoding1",
   "files": [
     {
@@ -208,8 +208,38 @@
       "isLocked": false
     },
     {
-      "projectID": 353232,
-      "fileID": 4941539,
+      "projectID": 419139,
+      "fileID": 4626083,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 870121,
+      "fileID": 5382824,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 322506,
+      "fileID": 5905130,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1312687,
+      "fileID": 9255112,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 678384,
+      "fileID": 10473712,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1040578,
+      "fileID": 8162208,
       "required": true,
       "isLocked": false
     },
