@@ -1,0 +1,2 @@
+version:3465
+resourcePacks:["vanilla","mod_resources","file/ChristmasPack_1.20.1_v2.0.zip"]

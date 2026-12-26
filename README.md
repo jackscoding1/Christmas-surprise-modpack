@@ -1,6 +1,6 @@
 # Christmas surprise modpack
 
-Minecraft **1.20.1** (Forge 47.4.28), 36 mods. Made for beating the Ender Dragon with friends in one go.
+Minecraft **1.20.1** (Forge 47.4.28), 40 mods, a Christmas texture pack and shaders. Made for beating the Ender Dragon with friends in one go.
 
 ## ⬇️ Download
 
@@ -25,10 +25,11 @@ One person opens their world and uses **Host** from the Essential menu to invite
 - **Gear:** Simply Swords, Armor of the Ages, Immersive Armors, Artifacts
 - **Copying gear:** ProjectE (Transmutation Table)
 - **Big stuff:** Create, Hollowmarch, True Ending (harder dragon fight)
-- **Fun:** Supplementaries, Camerapture, Carry On
+- **Fun:** Supplementaries, Camerapture, Carry On, Profet's Timber (chop one log and the whole tree falls)
 - **Multiplayer:** Essential
 - **Handy:** JEI, Corpse, Lootr (everyone gets their own loot from chests)
 - **Performance:** Embeddium, ModernFix, FerriteCore
+- **Looks:** Default-Style Christmas Pack (on), Complementary Reimagined shaders (**off, press K to turn them on**)
 
 ### Changed settings
 
