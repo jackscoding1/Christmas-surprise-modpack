@@ -1,6 +1,6 @@
 # Christmas surprise modpack
 
-Minecraft **1.20.1** (Forge 47.4.28), 35 mods. Made for beating the Ender Dragon with friends in one go.
+Minecraft **1.20.1** (Forge 47.4.28), 36 mods. Made for beating the Ender Dragon with friends in one go.
 
 ## ⬇️ Download
 
@@ -27,7 +27,7 @@ One person opens their world and uses **Host** from the Essential menu to invite
 - **Big stuff:** Create, Hollowmarch, True Ending (harder dragon fight)
 - **Fun:** Supplementaries, Camerapture, Carry On
 - **Multiplayer:** Essential
-- **Handy:** JEI, Corpse
+- **Handy:** JEI, Corpse, Lootr (everyone gets their own loot from chests)
 - **Performance:** Embeddium, ModernFix, FerriteCore
 
 ### Changed settings
