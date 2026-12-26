@@ -1,0 +1,412 @@
+{
+  "entries": [
+    {
+      "item": "simplyswords:arcanethyst",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:awakened_lichblade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:bloodwake",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:bramblethorn",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:brimstone_claymore",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:caelestis",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:chompolotl",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:dawnquiver",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:decaying_relic",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:dormant_relic",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:dreadwhisper",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:emberblade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:emberlash",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:enigma",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:flamewind",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:frostfall",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:gloampiercer",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:harbinger",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:hearthflame",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:hiveheart",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:icewhisper",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:ionbound_stormscale",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:livyatan",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:magiblade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:magiscythe",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:magispear",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:mjolnir",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:molten_edge",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:ribboncleaver",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:riftmane",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:righteous_relic",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:runic_tablet",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:shadowsting",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:slumbering_lichblade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:soulkeeper",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:soulpyre",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:soulrender",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:soulstalker",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:soulstealer",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:stars_edge",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:stormbringer",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:storms_edge",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:stormscale",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:sunfire",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:tainted_relic",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:tampered_remnant",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:tempest",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:the_devourer",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:thunderbrand",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:toxic_longsword",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:twisted_blade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:waking_lichblade",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:watcher_claymore",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:watching_warglaive",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:waxweaver",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:whisperwind",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:wickpiercer",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:wraithfang",
+      "emc": 65536
+    },
+    {
+      "item": "simplyswords:wraithmaw",
+      "emc": 65536
+    },
+    {
+      "item": "artifacts:anglers_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:antidote_vessel",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:aqua_dashers",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:bunny_hoppers",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:charm_of_sinking",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:chorus_totem",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:cloud_in_a_bottle",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:cowboy_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:cross_necklace",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:crystal_heart",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:digging_claws",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:everlasting_beef",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:feral_claws",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:fire_gauntlet",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:flame_pendant",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:flippers",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:golden_hook",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:helium_flamingo",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:kitty_slippers",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:lucky_scarf",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:night_vision_goggles",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:novelty_drinking_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:obsidian_skull",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:onion_ring",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:panic_necklace",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:pickaxe_heater",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:plastic_drinking_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:pocket_piston",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:power_glove",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:rooted_boots",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:running_shoes",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:scarf_of_invisibility",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:shock_pendant",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:snorkel",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:snowshoes",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:steadfast_spikes",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:superstitious_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:thorn_pendant",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:umbrella",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:universal_attractor",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:vampiric_glove",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:villager_hat",
+      "emc": 32768
+    },
+    {
+      "item": "artifacts:whoopee_cushion",
+      "emc": 32768
+    }
+  ]
+}

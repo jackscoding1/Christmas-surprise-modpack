@@ -1,0 +1,4 @@
+[processors]
+	[processors.EnchantmentProcessor]
+		enabled = true
+		persistent = true
